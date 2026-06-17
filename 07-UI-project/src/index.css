@@ -1,0 +1,9 @@
+ @import "tailwindcss";
+ .customer:hover{
+    color: gray;
+    cursor: pointer;
+ }
+ #animate::-webkit-scrollbar{
+   display:none;
+    color:lightskyblue;
+ }

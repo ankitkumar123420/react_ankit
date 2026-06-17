@@ -1,0 +1,21 @@
+ * {
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+ }
+
+ .Page1 {
+   height: 100vh;
+   width: 100%;
+   background-color: rgb(107, 107, 249);
+ }
+ .Page2 {
+   height: 100vh;
+   width: 100%;
+   background-color: orangered;
+ }
+ .Page3 {
+   height: 100vh;
+   width: 100%;
+   background-color:  rgb(2, 165, 229);
+ }
